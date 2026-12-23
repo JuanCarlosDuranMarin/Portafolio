@@ -3,70 +3,199 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Portafolio - Juan Carlos Durán Marín</title>
+  <meta name="description" content="Portafolio de Juan Carlos Durán Marín, Técnico de Nivel Superior en Informática y Aplicaciones." />
+  <meta name="theme-color" content="#e09a14" />
+  <title>Juan Carlos Durán Marín — Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="Ir al inicio">JC<span>.</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#sobre-mi">Perfil</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="header-link" href="CV Juan Carlos Duran Marin 2027.pdf" target="_blank" rel="noopener noreferrer">Ver CV <span aria-hidden="true">↗</span></a>
+  </header>
 
-<header>
-  <h1>Juan Carlos Durán Marín</h1>
-  <p>Estudiante TNS en Informática y Aplicaciones</p>
-</header>
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Disponible para nuevos desafíos</p>
+        <h1 id="hero-title">Juan Carlos<br /><span>Durán Marín</span></h1>
+        <p class="hero-role">Técnico de Nivel Superior en Informática y Aplicaciones</p>
+        <p class="hero-intro">Construyo soluciones digitales útiles: desde aplicaciones Android y desarrollo web hasta automatización y gestión de datos.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="mailto:juanduranmarin25@gmail.com">Hablemos <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-monogram">JC<span>.</span></div>
+        <div class="hero-label">TECNOLOGÍA<br />CON PROPÓSITO</div>
+        <span class="hero-spark spark-one">✳</span>
+        <span class="hero-spark spark-two">+</span>
+      </div>
+      <div class="hero-index"><span>01</span> / PORTAFOLIO</div>
+    </section>
 
-<main>
+    <section class="profile section-wrap" id="sobre-mi" aria-labelledby="profile-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / Perfil</p>
+        <h2 id="profile-title">Tecnología para<br />resolver problemas.</h2>
+      </div>
+      <div class="profile-copy">
+        <p class="lead">Soy Técnico de Nivel Superior en Informática y Aplicaciones, con una sólida base en desarrollo de software, automatización con Python, bases de datos y ciberseguridad ética.</p>
+        <p>Me apasiona crear herramientas que hagan más simple lo cotidiano. Cuento con certificaciones internacionales y disponibilidad inmediata para aportar en proyectos tecnológicos.</p>
+        <div class="profile-facts">
+          <div><span>Ubicación</span><strong>Arica, Chile</strong></div>
+          <div><span>Enfoque</span><strong>Software &amp; automatización</strong></div>
+          <div><span>Formación</span><strong>TNS titulado · 2026</strong></div>
+        </div>
+      </div>
+    </section>
 
-  <section id="sobre-mi">
-    <h2>Sobre mí</h2>
-    <article class="card">
-      <p>Soy estudiante de Técnico de Nivel Superior en Informática y Aplicaciones. Me gusta realizar páginas web, aplicaciones móviles, mantenimiento de computadoras y cableado de redes.</p>
-    </article>
-  </section>
+    <section class="projects section-wrap" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-heading projects-heading">
+        <div>
+          <p class="eyebrow">02 / Trabajo seleccionado</p>
+          <h2 id="projects-title">Proyectos con<br />impacto real.</h2>
+        </div>
+        <span class="section-count">03 PROYECTOS</span>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-topline"><span>01 — ANDROID</span><span class="project-symbol" aria-hidden="true">↗</span></div>
+          <div class="project-illustration budget-art" aria-hidden="true">
+            <div class="budget-window"><span></span><span></span><span></span><div class="budget-total"></div><div class="budget-bars"><i></i><i></i><i></i><i></i></div></div>
+          </div>
+          <h3>Gestor de gastos</h3>
+          <p>Aplicación nativa para controlar presupuestos y límites semanales o mensuales, con gastos organizados por categoría.</p>
+          <p class="project-impact">Balances financieros dinámicos en tiempo real, con una interfaz oscura optimizada.</p>
+          <ul class="tag-list" aria-label="Tecnologías"><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>SQLite</li></ul>
+        </article>
 
-  <section id="habilidades">
-    <h2>Habilidades</h2>
-    <ul class="skills-list card">
-      <li>HTML & CSS</li>
-      <li>PHP & MySQL</li>
-      <li>XAMPP</li>
-      <li>Cisco Packet Tracer</li>
-      <li>Android Studio</li>
-      <li>Redes y Cableado</li>
-      <li>Visual Studio Code</li>
-      <li>Visual Studio</li>
-      <li>VirtualBox</li>
-      <li>Informes Técnicos</li>
-    </ul>
-  </section>
+        <article class="project-card">
+          <div class="project-topline"><span>02 — ANDROID</span><span class="project-symbol" aria-hidden="true">↗</span></div>
+          <div class="project-illustration pet-art" aria-hidden="true"><div class="pet-cross">+</div><div class="pet-card"><span>♥</span><i></i><i></i><i></i></div></div>
+          <h3>Carnet virtual para mascotas</h3>
+          <p>Aplicación para gestionar historiales veterinarios, esquemas de vacunación y documentos de mascotas.</p>
+          <p class="project-impact">Desarrollada junto a documentación técnica completa y manuales de usuario.</p>
+          <ul class="tag-list" aria-label="Tecnologías"><li>Kotlin</li><li>Android Studio</li><li>Almacenamiento local</li></ul>
+        </article>
 
-  <section id="proyectos">
-    <h2>Proyectos destacados</h2>
-    <article class="card">
-      <h3>Foro con Base de Datos y API</h3>
-      <p>Desarrollé un foro funcional usando HTML, PHP, MySQL y XAMPP. Incluye autenticación de usuarios, secciones, comentarios y uso de API para modular funciones.</p>
-    </article>
-    <article class="card">
-      <h3>Aplicación de detección de gases</h3>
-      <p>App móvil desarrollada con Android Studio que se conecta a sensores MQ para detectar en tiempo real gases peligrosos y alertar al usuario sobre posibles riesgos.</p>
-    </article>
-  </section>
+        <article class="project-card">
+          <div class="project-topline"><span>03 — IOT &amp; ANDROID</span><span class="project-symbol" aria-hidden="true">↗</span></div>
+          <div class="project-illustration gas-art" aria-hidden="true"><div class="gas-ring"><span>MQ</span></div><div class="gas-wave"></div><div class="gas-alert">!</div></div>
+          <h3>Detector de gases</h3>
+          <p>Sistema de monitoreo ambiental y alertas en tiempo real que integra sensores de gas con una aplicación móvil.</p>
+          <p class="project-impact">Genera alertas de seguridad ante lecturas críticas detectadas en el entorno.</p>
+          <ul class="tag-list" aria-label="Tecnologías"><li>Kotlin</li><li>Arduino</li><li>MQ-2 · MQ-3 · MQ-4 · MQ-6 · MQ-8</li><li>Serie / módulo</li></ul>
+        </article>
+      </div>
+      <div class="projects-cta">
+        <a class="button button-light" href="https://noxu-corp.vercel.app" target="_blank" rel="noopener noreferrer">
+          Visita mi sitio web para ver todos mis proyectos en detalle
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
 
-  <section id="contacto">
-    <h2>Contacto</h2>
-    <article class="card">
-      <p><strong>Correo:</strong> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=juanduranmarin25@gmail.com" target="_blank" rel="noopener noreferrer">juanduranmarin25@gmail.com</a></p>
-      <p><strong>Teléfono:</strong> +56956154862</p>
-      <p><strong>Ubicación:</strong> Arica - Chile</p>
-      <p><strong>Curriculum Vitae:</strong></p>
-      <a href="CV Juan Carlos Duran Marin 2027.pdf" download="CV_JuanCarlosDuranMarin" class="btn-download" aria-label="Descargar CV de Juan Carlos Durán Marín">📄 Descargar CV</a>
-    </article>
-  </section>
+    <section class="expertise section-wrap" id="formacion" aria-labelledby="expertise-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / Lo que aporto</p>
+        <h2 id="expertise-title">Una base sólida.<br />Curiosidad constante.</h2>
+      </div>
+      <div class="expertise-content">
+        <div class="skills-panel">
+          <span class="card-kicker">COMPETENCIAS</span>
+          <ul class="skills-list">
+            <li>Desarrollo web responsivo</li>
+            <li>Tecnologías back-end y legacy</li>
+            <li>Python y scripts automatizados</li>
+            <li>Metodologías ágiles</li>
+            <li>Bases de datos: MySQL, MariaDB y SQL</li>
+            <li>Colaboración multidisciplinaria</li>
+          </ul>
+          <p class="tools-note">Experiencia con entornos locales como XAMPP y herramientas de gestión.</p>
+        </div>
+        <div class="certifications">
+          <span class="card-kicker">CERTIFICACIONES</span>
+          <ul>
+            <li>
+              <button class="credential-button" type="button" data-credential-file="assets/certificates/data-analytics-essentials.pdf" data-credential-title="Data Analytics Essentials">
+                <img class="credential-badge" src="assets/badges/data-analytics-essentials.png" alt="" draggable="false" />
+                <span class="credential-name">Data Analytics Essentials</span>
+                <span class="credential-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+            <li>
+              <button class="credential-button" type="button" data-credential-file="assets/certificates/data-science-essentials-python.pdf" data-credential-title="Data Science Essentials with Python">
+                <img class="credential-badge" src="assets/badges/data-science-essentials-python.png" alt="" draggable="false" />
+                <span class="credential-name">Data Science Essentials with Python</span>
+                <span class="credential-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+            <li>
+              <button class="credential-button" type="button" data-credential-file="assets/certificates/ethical-hacker.pdf" data-credential-title="Ethical Hacker">
+                <img class="credential-badge" src="assets/badges/ethical-hacker.png" alt="" draggable="false" />
+                <span class="credential-name">Ethical Hacker</span>
+                <span class="credential-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+            <li>
+              <button class="credential-button" type="button" data-credential-file="assets/certificates/english-for-it-2.pdf" data-credential-title="English for IT 2">
+                <img class="credential-badge" src="assets/badges/english-for-it-2.png" alt="" draggable="false" />
+                <span class="credential-name">English for IT 2</span>
+                <span class="credential-arrow" aria-hidden="true">↗</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+        <button class="education-card credential-button degree-card" type="button" data-credential-file="assets/certificates/titulacion.pdf" data-credential-title="Título de Técnico de Nivel Superior">
+          <span class="card-kicker">TITULACIÓN</span>
+          <strong>TNS en Informática y Aplicaciones Tecnológicas</strong>
+          <span>CFT Estatal de Arica y Parinacota · 2024 — 2026</span>
+          <span class="degree-hint">Ver certificado <span aria-hidden="true">↗</span></span>
+        </button>
+      </div>
+    </section>
 
-</main>
+    <section class="contact section-wrap" id="contacto" aria-labelledby="contact-title">
+      <div class="contact-main">
+        <p class="eyebrow">04 / Contacto</p>
+        <h2 id="contact-title">¿Creamos algo<br /><span>que importe?</span></h2>
+        <a class="button button-light" href="mailto:juanduranmarin25@gmail.com">Escríbeme <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-details">
+        <a href="mailto:juanduranmarin25@gmail.com"><span>EMAIL</span>juanduranmarin25@gmail.com</a>
+        <a href="tel:+56956154862"><span>TELÉFONO</span>+56 9 5615 4862</a>
+        <a href="https://www.linkedin.com/in/juan-duran-5b0842260" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span>Conectemos <b aria-hidden="true">↗</b></a>
+        <a href="https://github.com/JuanCarlosDuranMarin" target="_blank" rel="noopener noreferrer"><span>GITHUB</span>Mis proyectos <b aria-hidden="true">↗</b></a>
+        <a class="cv-download" href="CV Juan Carlos Duran Marin 2027.pdf" download="CV_Juan_Carlos_Duran_Marin_2027.pdf"><span>CURRÍCULUM</span>Descargar CV <b aria-hidden="true">↓</b></a>
+      </div>
+    </section>
+  </main>
 
-<footer>
-  &copy; 2025 Juan Carlos Durán Marín. Todos los derechos reservados.
-</footer>
-
-<script src="scripts.js"></script>
+  <footer class="site-footer">
+    <a class="wordmark" href="#inicio" aria-label="Volver al inicio">JC<span>.</span></a>
+    <p>Diseñado y construido por Juan Carlos Durán Marín.</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+  <dialog class="credential-dialog" id="credential-dialog" aria-labelledby="credential-title">
+    <div class="dialog-header">
+      <h2 id="credential-title"></h2>
+      <button class="dialog-close" type="button" aria-label="Cerrar ventana"><span aria-hidden="true">×</span></button>
+    </div>
+    <iframe id="credential-frame" title="Documento del certificado"></iframe>
+  </dialog>
+  <script src="scripts.js" defer></script>
 </body>
 </html>
