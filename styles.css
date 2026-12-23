@@ -71,6 +71,10 @@ a:focus-visible {
   text-decoration: none;
 }
 
+.site-header .wordmark {
+  letter-spacing: -0.04em;
+}
+
 .wordmark span,
 .hero h1 span,
 .contact h2 span {
